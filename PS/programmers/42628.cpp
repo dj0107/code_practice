@@ -6,7 +6,7 @@
 using namespace std;
 
 vector<int> solution(vector<string> operations) {
-
+    
 
     multiset<int> ms;
     for (int i=0; i<operations.size(); i++) {
